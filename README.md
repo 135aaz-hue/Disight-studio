@@ -1,1 +1,1 @@
-# Disight-studio
+# Design-studio
